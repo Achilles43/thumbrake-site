@@ -1,0 +1,54 @@
+# Thumbrake
+
+> Thumbrake (thumbrake.ge) — ციფრული მარკეტინგის სააგენტო თბილისში, საქართველო. საიტები, ონლაინ მაღაზიები, Meta/Google/TikTok რეკლამა, ანიმირებული ვიდეო რეკლამა, SMM, SEO, ბრენდინგი და AI ავტომატიზაცია. Digital marketing agency in Tbilisi, Georgia.
+
+- Founder: Giorgi Kvaratskhelia (გიორგი კვარაცხელია) — https://www.linkedin.com/in/gk-digital-marketer/
+- Location: Tbilisi, Georgia. Serves clients across Georgia and abroad.
+- Contact: WhatsApp / phone +995 557 07 73 73 · https://thumbrake.ge/plan/
+- Clients include: Hashbank, Cityzen, Zion, casio.ge, mywatch.ge, Tbilisi Architecture Forum and 25+ brands.
+- Team model: one contact (the founder) with a project-based team of vetted specialists; clients pay only for the roles their project needs.
+
+## Services
+
+- [ონლაინ მაღაზია](https://thumbrake.ge/online-shop/): ონლაინ მაღაზიის შექმნა Shopify-ზე: ქართული ბანკის გადახდები, მიწოდება, პროდუქტების ატვირთვა და ტრეკინგი რეკლამისთვის.
+  - [Shopify მაღაზია](https://thumbrake.ge/online-shop/shopify/): Shopify მაღაზიის შექმნა: ქართული ბანკის გადახდები, მიწოდება, ქართული ენა, პროდუქტების ატვირთვა და ტრეკინგი რეკლამისთვის.
+  - [Instagram-იდან მაღაზიამდე](https://thumbrake.ge/online-shop/instagram-to-shop/): ყიდი Instagram-ში DM-ით? გადაიყვანე გაყიდვები ონლაინ მაღაზიაზე: კატალოგი, კალათა, გადახდა და ნაკლები "ფასი?" კომენტარებში.
+  - [ონლაინ გადახდები](https://thumbrake.ge/online-shop/payments/): ონლაინ გადახდის ჩართვა საიტზე ან მაღაზიაში: TBC და BOG ბარათით გადახდა, Apple Pay, განვადება. ტექნიკური მხარე ჩვენზეა.
+- [საიტები](https://thumbrake.ge/websites/): საიტის დამზადება: ლენდინგ გვერდი, კორპორატიული და მრავალენოვანი საიტი. სწრაფი, მობილურზე მორგებული და SEO-ზე მომზადებული.
+  - [ლენდინგ გვერდი](https://thumbrake.ge/websites/landing-page/): ლენდინგ გვერდის დამზადება რეკლამისთვის: ერთი შეთავაზება, მკაფიო სტრუქტურა, სწრაფი ჩატვირთვა, ტრეკინგი და ფორმა, რომელიც ლიდებს აგროვებს.
+  - [კორპორატიული საიტი](https://thumbrake.ge/websites/corporate/): კორპორატიული საიტის დამზადება: სერვისები, კომპანიის ისტორია, გუნდი, ნამუშევრები და კონტაქტი. მრავალენოვანი, სწრაფი და SEO-ზე მომზადებული.
+  - [საიტი Wix-ზე](https://thumbrake.ge/websites/wix/): საიტის დამზადება Wix-ზე: ლამაზი დიზაინი, მარტივი მართვა, ფორმები, ჯავშნები და SEO. საიტი, რომელსაც თავად განაახლებ.
+  - [საიტის რედიზაინი](https://thumbrake.ge/websites/redesign/): საიტის რედიზაინი: ძველი საიტი ახალ, სწრაფ და მობილურზე მორგებულ ვერსიად. SEO პოზიციების შენარჩუნებით და გადამისამართებებით.
+- [Meta, Google და TikTok რეკლამა](https://thumbrake.ge/advertising/): რეკლამის მართვა: Facebook და Instagram, Google Ads, TikTok და LinkedIn. ტრეკინგი, ოპტიმიზაცია და გასაგები რეპორტი.
+  - [Facebook და Instagram რეკლამა](https://thumbrake.ge/advertising/facebook-instagram/): Facebook და Instagram რეკლამის მართვა: სტრატეგია, აუდიტორიები, კრეატივები, Pixel და Conversions API, ყოველკვირეული ოპტიმიზაცია და რეპორტი.
+  - [Google Ads](https://thumbrake.ge/advertising/google-ads/): Google Ads რეკლამა: Search, Performance Max, YouTube და დარეკვის კამპანიები. საკვანძო სიტყვები, კონვერსიის ტრეკინგი და ყოველკვირეული ოპტიმიზაცია.
+  - [TikTok რეკლამა](https://thumbrake.ge/advertising/tiktok/): TikTok რეკლამა საქართველოში: ვერტიკალური ვიდეოები, Spark Ads, TikTok Pixel და კამპანიები ახალგაზრდა აუდიტორიისთვის.
+  - [ტრეკინგი და ანალიტიკა](https://thumbrake.ge/advertising/tracking/): კონვერსიის ტრეკინგის აწყობა: Google Tag Manager, GA4, Meta Pixel და Conversions API, TikTok Pixel. იცოდე, რომელი რეკლამა მოგიტანა კლიენტი.
+- [ვიდეო რეკლამა](https://thumbrake.ge/video-ads/): ანიმირებული ვიდეო რეკლამა ქართული გახმოვანებით: ჰუკი 3 წამში, ვერსიები Reels-ისთვის, TikTok-ისთვის და YouTube-ისთვის.
+  - [ანიმაციური რეკლამა](https://thumbrake.ge/video-ads/animated/): ანიმაციური სარეკლამო ვიდეოები Reels-ისთვის, TikTok-ისთვის და YouTube-ისთვის: ჰუკი 3 წამში, გახმოვანება, სუბტიტრები და ყველა ფორმატი.
+  - [Reels და TikTok](https://thumbrake.ge/video-ads/reels-tiktok/): Reels და TikTok ვიდეოების მონტაჟი და შექმნა ბიზნესისთვის: ტრენდული ფორმატები, სუბტიტრები, ჰუკები და თვიური პაკეტები.
+  - [გახმოვანება](https://thumbrake.ge/video-ads/voiceover/): ქართული გახმოვანება სარეკლამო ვიდეოებისთვის, ახსნითი ვიდეოებისთვის და პრეზენტაციებისთვის: ხმის შერჩევა, სცენარი, მუსიკა და მიქსი.
+- [კონტენტი და სოციალური მედია](https://thumbrake.ge/content/): სოციალური მედიის მართვა: კონტენტ-გეგმა, პოსტები, Reels, AI პროდუქტის ფოტოები და ტექსტები ერთ სტილში.
+  - [SMM](https://thumbrake.ge/content/smm/): სოციალური მედიის მართვა (SMM) ბიზნესისთვის: კონტენტ-გეგმა, პოსტები, Reels, Stories, ქოფირაითინგი და თვიური რეპორტი, ერთ სტილში.
+  - [AI პროდუქტის ფოტოები](https://thumbrake.ge/content/ai-product-photos/): AI პროდუქტის ფოტოები საიტისთვის, მაღაზიისთვის და რეკლამისთვის: სტუდიური და ლაიფსთაილ კადრები ფოტოსესიის გარეშე, შენი რეალური პროდუქტით.
+  - [კოპირაიტინგი](https://thumbrake.ge/content/copywriting/): კოპირაიტინგი ქართულად: საიტის ტექსტები, სარეკლამო ტექსტები, ვიდეოს სცენარები, პოსტები და პროდუქტის აღწერები, რომლებიც ყიდის.
+- [SEO და Google Maps](https://thumbrake.ge/seo/): SEO ოპტიმიზაცია და Google Business Profile: ტექნიკური SEO, საკვანძო სიტყვები, კონტენტი და AI ძიებაში გამოჩენა.
+  - [Google Maps](https://thumbrake.ge/seo/google-maps/): Google Business Profile-ის შექმნა და ოპტიმიზაცია: კატეგორიები, ფოტოები, შეფასებები და პოსტები, რომ Google Maps-ზე პირველი გამოჩნდე.
+  - [SEO აუდიტი](https://thumbrake.ge/seo/seo-audit/): SEO აუდიტი და SEO ოპტიმიზაცია: ტექნიკური შემოწმება, სიჩქარე, ინდექსაცია, საკვანძო სიტყვები და კონკრეტული გეგმა, რა გამოვასწოროთ.
+  - [AI ძიება (GEO)](https://thumbrake.ge/seo/ai-search/): GEO: გამოჩნდი ChatGPT-ის, Gemini-ის და Google AI-ის პასუხებში. სტრუქტურირებული მონაცემები, llms.txt, FAQ და ბრენდის ფაქტები AI-სთვის.
+- [ლოგო და ბრენდინგი](https://thumbrake.ge/branding/): ბრენდინგი: ლოგოს შექმნა, ბრენდბუქი, შეფუთვის დიზაინი, რებრენდინგი და ბეჭდვითი მასალა ერთ სტილში.
+  - [ლოგოს შექმნა](https://thumbrake.ge/branding/logo/): ლოგოს შექმნა ბიზნესისთვის: 2–3 კონცეფცია, ვერსიები ყველა ზომისთვის და ყველა ფაილი. ლოგო, რომელიც ტელეფონის ეკრანზეც იკითხება.
+  - [ბრენდბუქის შექმნა](https://thumbrake.ge/branding/brandbook/): ბრენდბუქის შექმნა: ლოგოს წესები, ფერები, ფონტები, ტონი და მაგალითები. ერთი დოკუმენტი, რომ ბრენდი ყველგან ერთნაირად გამოიყურებოდეს.
+  - [შეფუთვის დიზაინი](https://thumbrake.ge/branding/packaging/): შეფუთვისა და ეტიკეტის დიზაინი, რომელიც თაროზე და Instagram-ში გამოირჩევა. მზადაა ბეჭდვისთვის, დაილაინით და ყველა ვერსიით.
+  - [რებრენდინგი](https://thumbrake.ge/branding/rebranding/): რებრენდინგი ბიზნესისთვის: ლოგოს და ვიზუალის განახლება ცნობადობის დაკარგვის გარეშე. ახალი სახე საიტზე, სოციალურ ქსელებში და აბრაზე.
+  - [სავიზიტო და ბეჭდვითი მასალა](https://thumbrake.ge/branding/business-cards/): სავიზიტო ბარათების, ფლაერების, მენიუს, ბანერების და ბეჭდვითი მასალის დიზაინი. ერთ სტილში, ბეჭდვისთვის მზა ფაილებით.
+- [AI ავტომატიზაცია](https://thumbrake.ge/automation/): AI ჩატბოტები Messenger-ში, Instagram-ში და WhatsApp-ში, ლიდები პირდაპირ CRM-ში და ავტომატური რეპორტები.
+  - [ჩატბოტი](https://thumbrake.ge/automation/chatbot/): AI ჩატბოტი ბიზნესისთვის: ავტომატური პასუხები Messenger-ში, Instagram-ში და WhatsApp-ში ქართულად, 24/7, ლიდების CRM-ში გადაგზავნით.
+  - [CRM და ლიდები](https://thumbrake.ge/automation/crm/): ლიდების ავტომატიზაცია: ფორმებიდან, Facebook ლიდ-ფორმებიდან და ჩატებიდან ლიდები პირდაპირ CRM-ში, შეტყობინებებით და სტატუსებით.
+  - [ავტომატური რეპორტები](https://thumbrake.ge/automation/reports/): ავტომატური მარკეტინგის რეპორტები და დაფები: Meta, Google Ads, GA4 და CRM ერთ ეკრანზე. ყოველკვირეული რეპორტი თავისით მოდის.
+
+## Other
+
+- [ნამუშევრები / Works](https://thumbrake.ge/works/)
+- [გუნდი / Team](https://thumbrake.ge/team/)
+- [უფასო გეგმა / Free plan](https://thumbrake.ge/plan/)
