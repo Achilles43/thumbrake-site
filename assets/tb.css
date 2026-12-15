@@ -1158,3 +1158,4 @@ main{overflow-x:clip}
 .roles.pick .rl.ai:not(.off){background:var(--ink);color:var(--lime)}.roles.pick .rl.ai:not(.off) small{color:#BDB8AC}
 @media (max-width:820px){.tps{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.av .eye,.rl .ms,.rl .ms .e2{animation:none}}
+.tpage{padding-top:clamp(96px,9vw,120px)}
