@@ -29,8 +29,9 @@ var SV={
  start:{t:'სატესტო კამპანია',d:'მცირე ბიუჯეტით ვამოწმებთ, რომელი მესიჯი და აუდიტორია მუშაობს, მერე ვზრდით.',p:'',u:'/advertising/'}
 };
 var KEY='tb_plan',S={step:0,A:{},done:false};
-try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.A)S=sv}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+try{localStorage.removeItem(KEY)}catch(e){}
+try{var sv=JSON.parse(sessionStorage.getItem(KEY)||'null');if(sv&&sv.A)S=sv}catch(e){}
+function save(){try{sessionStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function plan(A){var L=[],add=function(k){if(L.indexOf(k)<0)L.push(k)};
  var noSite=A.site==='none'||A.site==='social';
  if(A.need==='shop'){add(noSite?'shop':'fix');add('track');add(A.budget==='b1'||A.budget==='b0'?'start':'ads')}
@@ -72,13 +73,16 @@ function bind(){box.querySelectorAll('.opt').forEach(function(b){b.addEventListe
   tbTrack('generate_lead',{form:'plan_quiz',need:S.A.need,industry:S.A.ind,budget:S.A.budget});
   S.done=true;save();render()})}}
 function renderRes(){var L=plan(S.A),sum=summary(S.A,L),nm=S.c&&S.c.name?S.c.name.split(' ')[0]:'';
- var wa='გამარჯობა! გეგმა ვნახე საიტზე. '+(nm?'მე ვარ '+nm+'. ':'')+'ვარ: '+label('ind',S.A.ind)+'. მჭირდება: '+L.map(function(k){return SV[k].t}).join(', ')+'.';
+ var wa='გამარჯობა! გეგმა ვნახე საიტზე. '+(nm?'მე ვარ '+nm+'. ':'')+'ვარ: '+label('ind',S.A.ind)+'. მჭირდება: '+L.map(function(k){return SV[k].t}).join(', ')+(S.addV&&L.indexOf('video')<0?', + ვიდეო რეკლამა გახმოვანებით':'')+'.';
  box.innerHTML='<div class="pq-step res"><div class="k">შენი გეგმა</div><h2>'+(nm?esc(nm)+', ':'')+'აი, საიდან დავიწყებდით.</h2><div class="sum">'+sum+'</div>'+
   L.map(function(k,i){var s=SV[k];return '<div class="stp"><b class="nn">0'+(i+1)+'</b><div><h3>'+s.t+'</h3><p>'+s.d+' <a href="'+s.u+'">დეტალურად →</a></p></div>'+(s.p?'<div class="pr">'+s.p+'</div>':'')+'</div>'}).join('')+
+  (L.indexOf('video')<0?'<div class="addv'+(S.addV?' on':'')+'"><div class="av-vid"><video src="/media/reels/neon.mp4" poster="/media/reels/neon.jpg" muted loop playsinline autoplay></video><button type="button" class="av-snd">🔊</button></div><div class="av-tx"><span class="av-k">სურვილისამებრ</span><h3>+ ვიდეო რეკლამა ქართული გახმოვანებით</h3><p>ანიმირებული ვიდეო ჰუკით, რომელიც პირველ 3 წამში აჩერებს სქროლს. გეგმას გააძლიერებს, თუმცა აუცილებელი არ არის.</p><div class="ctas"><button type="button" class="btn sm'+(S.addV?' k':' p')+'" data-addv>'+(S.addV?'✓ დამატებულია':'+ დაამატე გეგმაში')+'</button><a class="lnk" href="/video-ads/">ნახე ვიდეოები →</a></div></div></div>':'')+
   '<p class="sub" style="margin:6px 0 0">ეს რეკომენდებული თანმიმდევრობაა — ყველაფერი ერთად არ გჭირდება. ზუსტ ფასს და ვადებს 15-წუთიან ზარზე შევთანხმდებით.</p>'+
   '<div class="ctas" style="margin-top:8px"><a class="btn wa" href="https://wa.me/995557077373?text='+encodeURIComponent(wa)+'" target="_blank" rel="noopener noreferrer">გეგმის განხილვა WhatsApp-ზე</a><a class="btn" href="tel:+995557077373">დარეკე: 557 07 73 73</a></div>'+
   '<div class="pq-nav"><button type="button" class="lnk" data-edit>← პასუხების შეცვლა</button><button type="button" class="lnk" data-reset>თავიდან დაწყება ↺</button></div></div>';
  prog.style.width='100%';
+ var av=box.querySelector('[data-addv]');if(av)av.addEventListener('click',function(){S.addV=!S.addV;save();if(window.tbTrack)tbTrack('plan_add_video',{on:S.addV});renderRes()});
+ var as=box.querySelector('.av-snd');if(as)as.addEventListener('click',function(){var v=box.querySelector('.av-vid video');v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}as.textContent=v.muted?'🔊':'🔇'});
  box.querySelector('[data-edit]').addEventListener('click',function(){S.done=false;S.step=0;save();render()});
  box.querySelector('[data-reset]').addEventListener('click',function(){S={step:0,A:{},done:false};save();render()});
  tbTrack('quiz_complete',{plan:L.join(',')})}
