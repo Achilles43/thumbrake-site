@@ -154,3 +154,19 @@ $$('form.lf[data-src]').forEach(function(f){var h=$('.hint',f);
 
 emit();
 })();
+/* mega menu: click toggle + outside close */
+(function(){var dd=document.querySelectorAll('.dd');dd.forEach(function(d){var b=d.querySelector('button');b.addEventListener('click',function(e){e.stopPropagation();var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+document.addEventListener('click',function(e){dd.forEach(function(d){if(!d.contains(e.target)){d.classList.remove('open');d.querySelector('button').setAttribute('aria-expanded','false')}})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')dd.forEach(function(d){d.classList.remove('open')})})})();
+/* clients wall: filter, tap-to-flip, stamp-in, 2-row marquee */
+(function(){
+var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.cw-wrap').forEach(function(w){var bs=w.querySelectorAll('.cw-flt button'),ts=w.querySelectorAll('.ct2:not(.next)'),grid=w.querySelector('.cw');
+ bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.toggle('on',x===b)});var c=b.dataset.f;
+  ts.forEach(function(t){var show=c==='all'||(' '+t.dataset.cat+' ').indexOf(' '+c+' ')>-1;t.classList.toggle('out',!show)});
+  grid.classList.remove('in');void grid.offsetWidth;grid.classList.add('in');if(window.__lenis)__lenis.resize();window.tbTrack&&tbTrack('clients_filter',{f:c})})});
+ ts.forEach(function(t){t.addEventListener('click',function(){if(matchMedia('(hover:none)').matches){var o=t.classList.contains('flip');ts.forEach(function(x){x.classList.remove('flip')});if(!o)t.classList.add('flip')}})})});
+document.querySelectorAll('.mq2 .row').forEach(function(r,i){if(RM)return;var x=i%2?-r.scrollWidth/2:0,dir=i%2?1:-1,v=0,py=pageYOffset;
+ window.addEventListener('scroll',function(){v=Math.max(-50,Math.min(50,pageYOffset-py));py=pageYOffset},{passive:true});
+ (function f(){v*=.9;var w=r.scrollWidth/2;x+=dir*(.5+Math.abs(v)*.3);if(x<-w)x+=w;if(x>0)x-=w;r.style.transform='translate3d('+x+'px,0,0)';requestAnimationFrame(f)})()});
+})();

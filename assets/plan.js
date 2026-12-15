@@ -2,7 +2,7 @@
 (function(){
 var root=document.getElementById('pq');if(!root)return;
 var Q=[
- {id:'need',t:'რა გჭირდება ყველაზე მეტად?',sub:'აირჩიე ერთი — დანარჩენს გეგმაში დავამატებთ.',o:[['shop','🛒','ონლაინ მაღაზია ან საიტი'],['ads','📈','მეტი კლიენტი რეკლამით'],['video','🎬','ვიდეო რეკლამა სოციალურ ქსელებში'],['unsure','🤔','არ ვიცი — მირჩიეთ']]},
+ {id:'need',t:'რა გჭირდება ყველაზე მეტად?',sub:'აირჩიე ერთი — დანარჩენს გეგმაში დავამატებთ.',o:[['shop','🛒','ონლაინ მაღაზია ან საიტი'],['ads','📈','მეტი კლიენტი რეკლამით'],['video','🎬','ვიდეო რეკლამა სოციალურ ქსელებში'],['content','📸','კონტენტი სოციალური მედიისთვის'],['seo','🔍','Google-ში და რუკაზე გამოჩენა'],['brand','🎨','ლოგო და ბრენდინგი'],['auto','🤖','AI ავტომატიზაცია, ბოტი'],['unsure','🤔','არ ვიცი, მირჩიეთ']]},
  {id:'ind',t:'რა სფეროში ხარ?',sub:'გეგმას შენს ბიზნესზე მოვარგებთ.',o:[['fashion','👗','ტანსაცმელი, აქსესუარები'],['beauty','💄','კოსმეტიკა, სილამაზე'],['food','🍽️','კვება, რესტორანი, კაფე'],['realty','🏢','უძრავი ქონება, დეველოპმენტი'],['service','🩺','სერვისი, კლინიკა, განათლება'],['other','✨','სხვა']]},
  {id:'site',t:'ახლა საიტი გაქვს?',sub:'',o:[['none','○','არა, ნულიდან ვიწყებ'],['social','📱','მხოლოდ Instagram / Facebook'],['weak','⚠️','კი, მაგრამ არ ყიდის'],['good','✅','კი, კარგად მუშაობს']]},
  {id:'adsnow',t:'რეკლამას ახლა როგორ აკეთებ?',sub:'',o:[['no','○','ჯერ არ ვაკეთებ'],['boost','👆','პოსტებს ვაბუსტებ'],['self','🛠️','კამპანიებს თავად ვმართავ'],['agency','🤝','სხვა მართავს — შედეგი არ მაკმაყოფილებს']]},
@@ -15,13 +15,18 @@ var IND={fashion:'ტანსაცმელსა და აქსესუა
  service:'სერვისში კლიენტი ჯერ ნდობას ეძებს — მკაფიო საიტი, მარტივი ჯავშანი და რეკლამა, რომელიც სწორ ადამიანს სწორ მომენტში აჩვენებს შენს შეთავაზებას.',
  other:'ნებისმიერ ბიზნესში ფორმულა იგივეა — ადამიანმა უნდა გაჩეროს სქროლი, გაიგოს შეთავაზება და მარტივად გიყიდოს.'};
 var SV={
- shop:{t:'ონლაინ მაღაზია',d:'დიზაინი, ბარათით გადახდა, მიწოდება, მობილური ვერსია და ტრეკინგი — მზადაა 14 დღეში.',p:'2 000₾-დან',u:'/online-shop/'},
- fix:{t:'საიტის გამართვა გაყიდვისთვის',d:'სისწრაფე, checkout, ტრეკინგი და გვერდები, რომლებიც ვიზიტორს მყიდველად აქცევს.',p:'შეფასების შემდეგ',u:'/online-shop/'},
- track:{t:'ტრეკინგის აწყობა',d:'GA4, Meta Pixel და Conversions API — რომ იცოდე, რომელი რეკლამა ყიდის.',p:'600₾-დან',u:'/advertising/'},
- ads:{t:'Meta და Google რეკლამა',d:'კამპანიების აწყობა, კრეატივების ტესტი, ყოველკვირეული ოპტიმიზაცია და გასაგები რეპორტი.',p:'1 500₾/თვე-დან',u:'/advertising/'},
- audit:{t:'რეკლამის უფასო აუდიტი',d:'ვნახავთ, სად იკარგება ბიუჯეტი და რა უნდა გასწორდეს პირველ რიგში.',p:'უფასო',u:'/advertising/'},
- video:{t:'ვიდეო რეკლამა',d:'მოკლე ვიდეოები ქართული გახმოვანებით, პირველი 3 წამის ჰუკით — Reels, Stories, TikTok.',p:'ფასი შეთანხმებით',u:'/video-ads/'},
- start:{t:'სატესტო კამპანია',d:'მცირე ბიუჯეტით ვამოწმებთ, რომელი მესიჯი და აუდიტორია მუშაობს, მერე ვზრდით.',p:'1 500₾/თვე-დან',u:'/advertising/'}
+ shop:{t:'ონლაინ მაღაზია',d:'დიზაინი, ბარათით გადახდა, მიწოდება, მობილური ვერსია და ტრეკინგი — მზადაა 14 დღეში.',p:'',u:'/online-shop/'},
+ fix:{t:'საიტის გამართვა გაყიდვისთვის',d:'სისწრაფე, checkout, ტრეკინგი და გვერდები, რომლებიც ვიზიტორს მყიდველად აქცევს.',p:'',u:'/online-shop/'},
+ track:{t:'ტრეკინგის აწყობა',d:'GA4, Meta Pixel და Conversions API — რომ იცოდე, რომელი რეკლამა ყიდის.',p:'',u:'/advertising/'},
+ ads:{t:'Meta და Google რეკლამა',d:'კამპანიების აწყობა, კრეატივების ტესტი, ყოველკვირეული ოპტიმიზაცია და გასაგები რეპორტი.',p:'',u:'/advertising/'},
+ audit:{t:'რეკლამის უფასო აუდიტი',d:'ვნახავთ, სად იკარგება ბიუჯეტი და რა უნდა გასწორდეს პირველ რიგში.',p:'',u:'/advertising/'},
+ video:{t:'ვიდეო რეკლამა',d:'მოკლე ვიდეოები ქართული გახმოვანებით, პირველი 3 წამის ჰუკით — Reels, Stories, TikTok.',p:'',u:'/video-ads/'},
+ content:{t:'კონტენტი სოციალური მედიისთვის',d:'კონტენტ-გეგმა, პოსტები, კარუსელები, Reels და AI პროდუქტის ფოტოები ერთ სტილში.',p:'',u:'/content/'},
+ seo:{t:'SEO და Google Maps',d:'Google Business პროფილი, ლოკალური SEO და საიტის ტექნიკური გამართვა, რომ პირველს გპოულობდნენ.',p:'',u:'/seo/'},
+ brand:{t:'ლოგო და ბრენდინგი',d:'ლოგო, ფერები, ფონტები და ბრენდბუქი, რომ ყველგან ერთნაირად და ძვირად გამოიყურებოდე.',p:'',u:'/branding/'},
+ auto:{t:'AI ავტომატიზაცია',d:'ბოტები, ავტომატური რეპორტები და CRM-თან კავშირი, რომ რუტინა თავისით სრულდებოდეს.',p:'',u:'/automation/'},
+ site:{t:'საიტი ბიზნესისთვის',d:'Landing ან მრავალგვერდიანი საიტი, სწრაფი, მობილურზე მორგებული და რეკლამისთვის მზად.',p:'',u:'/websites/'},
+ start:{t:'სატესტო კამპანია',d:'მცირე ბიუჯეტით ვამოწმებთ, რომელი მესიჯი და აუდიტორია მუშაობს, მერე ვზრდით.',p:'',u:'/advertising/'}
 };
 var KEY='tb_plan',S={step:0,A:{},done:false};
 try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.A)S=sv}catch(e){}
@@ -31,6 +36,10 @@ function plan(A){var L=[],add=function(k){if(L.indexOf(k)<0)L.push(k)};
  if(A.need==='shop'){add(noSite?'shop':'fix');add('track');add(A.budget==='b1'||A.budget==='b0'?'start':'ads')}
  else if(A.need==='ads'){if(A.adsnow==='agency'||A.adsnow==='self')add('audit');if(noSite)add('shop');else if(A.site==='weak')add('fix');add('track');add('ads')}
  else if(A.need==='video'){add('video');add(A.adsnow==='self'||A.adsnow==='agency'?'audit':'start');if(noSite)add('shop')}
+ else if(A.need==='content'){add('content');add('video');add(A.adsnow==='no'?'start':'ads')}
+ else if(A.need==='seo'){add(noSite?'site':'seo');if(!noSite)add('track');else add('seo');add('ads')}
+ else if(A.need==='brand'){add('brand');add(noSite?'site':'content');add('content')}
+ else if(A.need==='auto'){add('auto');add('track');add(noSite?'site':'ads')}
  else{if(noSite)add('shop');else if(A.site==='weak')add('fix');else add('audit');add('video');add('ads')}
  if(L.length<3&&L.indexOf('video')<0)add('video');
  return L.slice(0,3)}
@@ -65,7 +74,7 @@ function bind(){box.querySelectorAll('.opt').forEach(function(b){b.addEventListe
 function renderRes(){var L=plan(S.A),sum=summary(S.A,L),nm=S.c&&S.c.name?S.c.name.split(' ')[0]:'';
  var wa='გამარჯობა! გეგმა ვნახე საიტზე. '+(nm?'მე ვარ '+nm+'. ':'')+'ვარ: '+label('ind',S.A.ind)+'. მჭირდება: '+L.map(function(k){return SV[k].t}).join(', ')+'.';
  box.innerHTML='<div class="pq-step res"><div class="k">შენი გეგმა</div><h2>'+(nm?esc(nm)+', ':'')+'აი, საიდან დავიწყებდით.</h2><div class="sum">'+sum+'</div>'+
-  L.map(function(k,i){var s=SV[k];return '<div class="stp"><b class="nn">0'+(i+1)+'</b><div><h3>'+s.t+'</h3><p>'+s.d+' <a href="'+s.u+'">დეტალურად →</a></p></div><div class="pr">'+s.p+'</div></div>'}).join('')+
+  L.map(function(k,i){var s=SV[k];return '<div class="stp"><b class="nn">0'+(i+1)+'</b><div><h3>'+s.t+'</h3><p>'+s.d+' <a href="'+s.u+'">დეტალურად →</a></p></div>'+(s.p?'<div class="pr">'+s.p+'</div>':'')+'</div>'}).join('')+
   '<p class="sub" style="margin:6px 0 0">ეს რეკომენდებული თანმიმდევრობაა — ყველაფერი ერთად არ გჭირდება. ზუსტ ფასს და ვადებს 15-წუთიან ზარზე შევთანხმდებით.</p>'+
   '<div class="ctas" style="margin-top:8px"><a class="btn wa" href="https://wa.me/995557077373?text='+encodeURIComponent(wa)+'" target="_blank" rel="noopener noreferrer">გეგმის განხილვა WhatsApp-ზე</a><a class="btn" href="tel:+995557077373">დარეკე: 557 07 73 73</a></div>'+
   '<div class="pq-nav"><button type="button" class="lnk" data-edit>← პასუხების შეცვლა</button><button type="button" class="lnk" data-reset>თავიდან დაწყება ↺</button></div></div>';
