@@ -3,7 +3,7 @@
    feed "thumb-brake" demo, pinned horizontal works, steps progress, FAQ). */
 (function(){
 var D=document, W=window, root=D.documentElement;
-var RM=W.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var RM0=W.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches,RM=false;
 var FINE=W.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
 var $=function(s,c){return (c||D).querySelector(s)}, $$=function(s,c){return Array.prototype.slice.call((c||D).querySelectorAll(s))};
 var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
@@ -32,7 +32,7 @@ var scrollY=W.pageYOffset, ticking=false, subs=[];
 function onScroll(fn){subs.push(fn)}
 function emit(){scrollY=W.pageYOffset;subs.forEach(function(f){f(scrollY)})}
 function startLenis(){
- if(RM||!W.Lenis)return false;
+ if(RM0||!W.Lenis)return false;
  var l=new Lenis({duration:1.15,easing:function(t){return Math.min(1,1.001-Math.pow(2,-10*t))},smoothWheel:true,touchMultiplier:1.4});
  W.__lenis=l;l.on('scroll',emit);
  function raf(t){l.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
@@ -160,7 +160,7 @@ document.addEventListener('click',function(e){dd.forEach(function(d){if(!d.conta
 document.addEventListener('keydown',function(e){if(e.key==='Escape')dd.forEach(function(d){d.classList.remove('open')})})})();
 /* clients wall: filter, tap-to-flip, stamp-in, 2-row marquee */
 (function(){
-var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var RM=false;
 document.querySelectorAll('.cw-wrap').forEach(function(w){var bs=w.querySelectorAll('.cw-flt button'),ts=w.querySelectorAll('.ct2:not(.next)'),grid=w.querySelector('.cw');
  bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.toggle('on',x===b)});var c=b.dataset.f;
   ts.forEach(function(t){var show=c==='all'||(' '+t.dataset.cat+' ').indexOf(' '+c+' ')>-1;t.classList.toggle('out',!show)});
@@ -172,7 +172,7 @@ document.querySelectorAll('.mq2 .row').forEach(function(r,i){if(RM)return;var x=
 })();
 /* scroll scenes engine: sets --p (0..1) and cumulative .stN classes */
 (function(){
-var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var RM=false;
 var sc=[].slice.call(document.querySelectorAll('.scene'));
 sc.forEach(function(s){s._n=+s.dataset.steps||4;s._st=-1});
 function setStep(s,st){if(st===s._st)return;for(var k=1;k<=s._n;k++)s.classList.toggle('st'+k,k<=st);if(st>s._st&&st===s._n&&window.tbTrack)tbTrack('scene_done',{scene:s.dataset.name||''});s._st=st}

@@ -630,7 +630,7 @@ main{overflow-x:clip}
   .bwall{grid-template-columns:minmax(0,1fr)}.bwall div{border-right:0!important}
   .ph-hero{padding:44px 0 60px}.ph-hero .vz{height:300px}
 }
-@media (prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce) and (min-width:100000px){
   *,*::before,*::after{animation:none!important;transition:none!important}
   [data-rv],.sw-w>span{opacity:1!important;transform:none!important}
   .vads .bars i,.v-cre .ad .ctr i{transform:none}
@@ -824,7 +824,7 @@ main{overflow-x:clip}
   .sgrid{grid-template-columns:minmax(0,1fr)}
   .sg{border-right:0!important;border-bottom:var(--line)!important;min-height:0}.sg:last-child{border-bottom:0!important}
 }
-@media (prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce) and (min-width:100000px){
   .v-ig .g i{transform:none;opacity:1}.v-ig .c1,.v-ig .c2,.v-map .card2,.v-bot .m,.v-build .blk{opacity:1;transform:none}
   .v-cal .dd2 i.p::after,.v-pal .sw{transform:none}.v-speed .g .fg{stroke-dashoffset:8}
   .v-lang .wd2 div:nth-child(1){opacity:1}
@@ -884,7 +884,7 @@ main{overflow-x:clip}
 .mq2 .lt img{max-height:100%;max-width:100%;object-fit:contain}
 @media (max-width:1020px){.cw{grid-template-columns:repeat(4,minmax(0,1fr))}.cw-top{grid-template-columns:1fr;gap:10px}}
 @media (max-width:640px){.cw{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mq2 .lt{height:52px;width:120px}.cw-flt{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 22px;padding:0 16px 6px;scrollbar-width:none}.cw-flt::-webkit-scrollbar{display:none}.cw-flt button{flex:none}}
-@media (prefers-reduced-motion:reduce){.cw.stamp .ct2{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce) and (min-width:100000px){.cw.stamp .ct2{opacity:1;transform:none}}
 
 /* ===================== v2.3 — scroll scenes ===================== */
 @property --p{syntax:"<number>";inherits:true;initial-value:0}
@@ -1075,7 +1075,7 @@ main{overflow-x:clip}
   .s-night .shop{width:62%}
   .s-build .hr{grid-template-columns:1fr}.s-build .im{min-height:70px}.s-build .cards i{height:40px}
 }
-@media (prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce) and (min-width:100000px){
   .scene{height:auto!important;--p:1}.scene .pin{position:relative;height:auto;padding:84px 0}
 }
 
@@ -1157,7 +1157,7 @@ main{overflow-x:clip}
 .roles.pick .rl:not(.off){background:var(--lime);color:#111}.roles.pick .rl:not(.off) small{color:#333}
 .roles.pick .rl.ai:not(.off){background:var(--ink);color:var(--lime)}.roles.pick .rl.ai:not(.off) small{color:#BDB8AC}
 @media (max-width:820px){.tps{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.av .eye,.rl .ms,.rl .ms .e2{animation:none}}
+@media (prefers-reduced-motion:reduce) and (min-width:100000px){.av .eye,.rl .ms,.rl .ms .e2{animation:none}}
 .tpage{padding-top:clamp(96px,9vw,120px)}
 /* ===================== v2.5 — sub-service pages ===================== */
 .ticks a.tl{color:inherit;text-decoration:none;border-bottom:2px solid var(--lime);transition:background .2s}
