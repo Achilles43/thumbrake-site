@@ -10,7 +10,18 @@ var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
 
 /* ---------------- tracking (unchanged API) ---------------- */
 W.dataLayer=W.dataLayer||[];
-W.tbTrack=function(ev,p){try{var o={event:ev};for(var k in p||{})o[k]=p[k];dataLayer.push(o);if(W.fbq&&ev==='generate_lead')fbq('track','Lead');if(W.fbq&&ev==='contact_click')fbq('track','Contact')}catch(e){}};
+/* Meta Pixel — Thumbrake Pixel */
+(function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)})(W,D,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1198980606161284');fbq('track','PageView');
+(function(){var seg=location.pathname.split('/').filter(Boolean);if(seg.length&&['privacy','team','plan'].indexOf(seg[0])<0){fbq('track','ViewContent',{content_name:(D.title||'').split(' — ')[0].slice(0,80),content_category:seg[0],content_ids:[seg.join('/')],content_type:'service'})}})();
+function eid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,8)}
+W.tbTrack=function(ev,p){try{var o={event:ev};for(var k in p||{})o[k]=p[k];dataLayer.push(o);if(!W.fbq)return;p=p||{};
+ if(ev==='generate_lead')fbq('track','Lead',{content_name:p.form||'form',content_category:p.need||'',value:0,currency:'USD'},{eventID:eid()});
+ else if(ev==='contact_click')fbq('track','Contact',{method:p.method||''},{eventID:eid()});
+ else if(ev==='quiz_start')fbq('trackCustom','QuizStart');
+ else if(ev==='quiz_complete')fbq('trackCustom','QuizComplete',{plan:p.plan||''});
+ else if(ev==='team_pick')fbq('trackCustom','TeamPick',{project:p.project||''});
+}catch(e){}};
 D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'',m=null;
  if(/wa\.me|whatsapp/i.test(h))m='whatsapp';else if(/t\.me\//i.test(h))m='telegram';else if(/^tel:/i.test(h))m='phone';else if(/^mailto:/i.test(h))m='email';
  if(m)tbTrack('contact_click',{method:m,link_url:h})},true);
