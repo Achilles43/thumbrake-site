@@ -117,6 +117,35 @@ R.wizard=(el,c)=>{
  show(0);
 };
 
+
+/* ---------- full mini-website demo (fictional brand) ---------- */
+R.site=(el,c)=>{
+ const T=c.th;const wrap=el.closest('.msw');
+ const ms=h('div',{class:'ms',style:`--mbg:${T.bg};--mink:${T.ink};--mmut:${T.mut};--macc:${T.acc};--mcard:${T.card};--mf:${T.font};--mr:${T.r}`});
+ const nav=h('nav',{class:'mnv'}),main=h('main',{class:'mmain'});
+ const toast=h('div',{class:'mtoast'});const say=t=>{toast.textContent=t;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(()=>toast.classList.remove('on'),2200)};
+ const btn=(t,f,cls='')=>h('button',{class:'mbtn '+cls,type:'button',on:{click:f}},t);
+ const B={
+  hero:b=>h('section',{class:'mhero'},h('div',{},h('h3',{},b.h),h('p',{},b.s),btn(b.cta+' →',()=>go(b.go))),h('div',{class:'mart'},b.art)),
+  stats:b=>h('div',{class:'mstats'},...b.i.map(([n,l])=>h('div',{},h('b',{},n),h('span',{},l)))),
+  h:b=>h('h4',{class:'mh'},b.h),
+  cards:b=>h('div',{class:'mcards'},...b.i.map(([e,t,s,cta])=>h('div',{class:'mcard'},h('div',{class:'mem'},e),h('b',{},t),h('small',{},s),btn(cta,()=>say(b.ok),'sm')))),
+  list:b=>h('div',{class:'mlist'},...b.i.map(([e,t,s])=>h('div',{class:'mli'},h('span',{class:'mem2'},e),h('div',{},h('b',{},t),h('small',{},s)),b.btn?btn(b.btn,e2=>{e2.target.textContent='✓';e2.target.disabled=true;say('✓ '+t)},'sm'):null))),
+  gallery:b=>h('div',{class:'mgal'},...b.i.map(e=>h('div',{},e))),
+  steps:b=>h('div',{class:'msteps'},...b.i.map(([n,t,s])=>h('div',{class:'mst'+(n==='✓'?' done':n==='●'?' now':'')},h('i',{},n),h('div',{},h('b',{},t),h('small',{},s))))),
+  form:b=>{const f=h('form',{class:'mform',novalidate:true},h('h4',{class:'mh'},b.h),...b.f.map(x=>h('input',{placeholder:x,'aria-label':x})));
+   if(b.chips){const ch=h('div',{class:'mchips'},...b.chips.map((x,i)=>{const p=h('button',{type:'button',class:i?'':'on'},x);p.onclick=()=>ch.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===p));return p}));f.append(ch)}
+   const s=btn(b.cta+' →',e=>{e.preventDefault();f.replaceWith(h('div',{class:'mok'},b.ok))});f.append(s);return f}
+ };
+ const tabs=c.pages.map(([n],i)=>btn(n,()=>go(i),'tab'));
+ function go(i){tabs.forEach((t,j)=>t.classList.toggle('on',i===j));main.replaceChildren(...c.pages[i][1].map(b=>B[b.t](b)));main.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:280,easing:'ease-out'});ms.classList.remove('open')}
+ const burger=h('button',{class:'mburg',type:'button','aria-label':'მენიუ',on:{click:()=>ms.classList.toggle('open')}},'☰');
+ nav.append(...tabs);
+ ms.append(h('header',{class:'mhd'},h('span',{class:'mlogo'},h('i',{},c.logo),c.brand),nav,burger),main,h('footer',{class:'mft'},`© ${c.brand} · ${c.dom}`),toast);
+ const frame=h('div',{class:'bf'},h('div',{class:'bfbar'},h('i'),h('i'),h('i'),h('span',{class:'url'},'🔒 '+c.dom)),ms);
+ const dev=h('div',{class:'devt'},...[['🖥 კომპიუტერი',''],['📱 ტელეფონი','m']].map(([t,v],i)=>{const p=h('button',{type:'button',class:'pill'+(i?'':' on')},t);p.onclick=()=>{frame.classList.toggle('mob',v==='m');dev.querySelectorAll('.pill').forEach(y=>y.classList.toggle('on',y===p))};return p}));
+ el.append(dev,frame);go(0);
+};
 function init(){document.querySelectorAll('.dm[data-demo]').forEach(d=>{const cfg=JSON.parse(d.querySelector('script.cfg').textContent);const bd=d.querySelector('.bd');bd.classList.add({menu:'mn',schedule:'sch',quiz:'qz',catalog:'ctg',wizard:'wz'}[d.dataset.demo]||'x');try{R[d.dataset.demo](bd,cfg)}catch(e){console.error(e)}})}
 document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init();
 })();
