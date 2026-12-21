@@ -132,3 +132,15 @@
  .ctg .cards,.wz .ops{grid-template-columns:1fr}
  .dm .bd{padding:14px}
 }
+/* mobile: long card lists become swipeable rows instead of long vertical scroll */
+@media (max-width:640px){
+ .incg.c3,.pains{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:4px 16px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-padding:0 16px}
+ .incg.c3:after,.pains:after{content:"";flex:0 0 4px}
+ .incg.c3::-webkit-scrollbar,.pains::-webkit-scrollbar{display:none}
+ .incg.c3>.ic2,.pains>.pn2{flex:0 0 80%;scroll-snap-align:start;opacity:1!important;transform:none!important}
+ .incg.c3>.ic2{padding:18px}
+ .incg.c3>.ic2 h3{font-size:19px;margin:8px 0 6px}
+ .incg.c3>.ic2 p{font-size:15px}
+ .pn2 .q{font-size:16px;padding:16px 18px}
+ .pn2 .a{padding:14px 18px;font-size:15px}
+}
